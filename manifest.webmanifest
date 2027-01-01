@@ -1,18 +1,38 @@
+
 {
+  "id": "./",
   "name": "BI SPORTS TV",
   "short_name": "BI SPORTS TV",
-  "description": "Your World of Football. Live Scores, Results and Sports News.",
+  "description": "BI SPORTS TV - Your destination for sports streaming, live sports and sports entertainment.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#0b1018",
-  "theme_color": "#111318",
+  "orientation": "portrait",
+  "background_color": "#000000",
+  "theme_color": "#D4AF37",
+  "categories": [
+    "sports",
+    "entertainment"
+  ],
   "icons": [
+    {
+      "src": "./app-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./app-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
     {
       "src": "./app-icon.svg",
       "sizes": "any",
       "type": "image/svg+xml",
-      "purpose": "any maskable"
+      "purpose": "any"
     }
   ]
 }
+
