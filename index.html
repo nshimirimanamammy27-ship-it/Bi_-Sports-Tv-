@@ -1,10 +1,13 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#087a43">
+<meta name="theme-color" content="#111318">
+<meta name="application-name" content="BI SPORTS TV">
+<link rel="icon" type="image/svg+xml" href="./app-icon.svg">
+<link rel="apple-touch-icon" href="./app-icon.svg">
+<link rel="manifest" href="./manifest.webmanifest">
 <title>BI SPORTS TV</title>
 
 <style>
@@ -15,15 +18,16 @@ body{
  padding-bottom:75px
 }
 header{
- background:#087a43;padding:17px;
+ background:#111318;padding:12px 17px;
  display:flex;align-items:center;
- justify-content:space-between;
- border-bottom:4px solid #ce2028
+ justify-content:space-between;gap:12px;
+ border-bottom:3px solid #bf202b
 }
-.logo{font-size:23px;font-weight:900}
+.brand{display:inline-flex;align-items:center;min-width:0}
+.brand img{display:block;width:min(100%,310px);height:auto;max-height:76px}
 .live{
  background:#ce2028;padding:7px 12px;
- border-radius:20px;font-size:12px;font-weight:bold
+ border-radius:20px;font-size:12px;font-weight:bold;flex:none
 }
 nav{
  display:flex;overflow-x:auto;
@@ -120,13 +124,18 @@ footer{
 }
 footer button{background:none;color:white;border:0;font-size:12px}
 footer span{display:block;font-size:19px;margin-bottom:4px}
+@media (max-width:380px){
+ header{padding:10px 12px}
+ .brand img{width:min(100%,245px);max-height:62px}
+ .live{font-size:10px;padding:6px 9px}
+}
 </style>
 </head>
 
 <body>
 
 <header>
- <div class="logo">🇧🇮 BI SPORTS <span>TV</span></div>
+ <a class="brand" href="./" aria-label="BI SPORTS TV home"><img src="./logo.svg" alt="BI SPORTS TV"></a>
  <div class="live">● SPORTS</div>
 </header>
 

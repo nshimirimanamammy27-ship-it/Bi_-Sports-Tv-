@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 280" role="img" aria-labelledby="title desc">
+  <title id="title">BI SPORTS TV</title>
+  <desc id="desc">Premium black, gold, white and red sports television logo with a football.</desc>
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff1b3"/><stop offset=".42" stop-color="#d9ad4b"/><stop offset="1" stop-color="#9c6a19"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#19212c"/><stop offset="1" stop-color="#080b10"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%"><feDropShadow dx="0" dy="7" stdDeviation="7" flood-color="#000" flood-opacity=".55"/></filter>
+  </defs>
+  <g filter="url(#shadow)">
+    <path d="M72 45 118 18M182 45l39-27" fill="none" stroke="url(#gold)" stroke-linecap="round" stroke-width="8"/>
+    <rect x="30" y="51" width="232" height="171" rx="25" fill="#090c11" stroke="url(#gold)" stroke-width="9"/>
+    <rect x="47" y="67" width="198" height="134" rx="15" fill="url(#screen)" stroke="#fff" stroke-opacity=".2" stroke-width="2"/>
+    <path d="M62 179c32-34 60-47 93-47 30 0 52 11 76 31v23H62z" fill="#bf202b" opacity=".92"/>
+    <circle cx="145" cy="129" r="47" fill="url(#gold)" stroke="#fff1b3" stroke-width="3"/>
+    <path d="m145 107 15 11-6 18h-18l-6-18zm-31-8 12 7-5 12-15 1-7-10zm63 0 15 10-7 10-15-1-5-12zm-72 39 15-2 8 12-7 12-16-3zm80 0 15 3-1 19-16 3-7-12zm-54 30 14-10 14 10-3 15-11 7-11-7z" fill="#141820"/>
+    <rect x="104" y="229" width="84" height="8" rx="4" fill="url(#gold)"/>
+    <path d="M92 242h108" stroke="#d7ac4c" stroke-width="6" stroke-linecap="round"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" font-weight="900" letter-spacing="1">
+    <text x="300" y="137" font-size="83" fill="#fff">BI</text>
+    <text x="401" y="137" font-size="83" fill="url(#gold)">SPORTS</text>
+    <path d="M304 157h548" stroke="#d8ad4c" stroke-width="4"/>
+    <text x="305" y="225" font-size="55" letter-spacing="12" fill="#fff">TV</text>
+    <text x="405" y="220" font-size="20" letter-spacing="7" fill="#e0525b">LIVE · EVERY MOMENT</text>
+  </g>
+</svg>
